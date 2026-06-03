@@ -1,0 +1,5 @@
+<p>Bonjour <%= @customer.name %>,</p>
+
+<p>Votre facture n°<%= @invoice.id %> d'un montant de <%= @invoice.amount_cents / 100 %> € est échue depuis le <%= @invoice.due_date %>.</p>
+
+<p>Merci de régulariser votre situation.</p>
